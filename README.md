@@ -11,9 +11,9 @@
 #### **Bolsista de Iniciação Científica (PROBIC/FAPERGS)** - _UNISC_ (_10/2026 - Em andamento_)
 - Projeto de pesquisa: "Diagnóstico de tuberculose utilizando imagens de emissão de plasma com Inteligência Artificial: estudo de validação", envolvendo aplicação de IA e análise de imagens para apoio ao diagnóstico de tuberculose.
 - Apoio ao desenvolvimento e à utilização de plataformas e ferramentas tecnológicas aplicadas a projetos de pesquisa da universidade.
-- Desenvolvimento de um sistema web para verificação de conformidade de artigos submetidos à RECI (Revista de Epidemiologia e Controle de Infecção).  [clique aqui para ver o repositório](https://github.com/MariaEduardaMueller/RECI-article-checker)
+- Desenvolvimento de um sistema web para verificação de conformidade de artigos submetidos à RECI (Revista de Epidemiologia e Controle de Infecção).  [clique aqui](https://github.com/MariaEduardaMueller/RECI-article-checker)
 
-- Desenvolvimento de um sistema para cadastro e consulta da ficha de identificação e saúde de pessoas privadas de liberdade, com geração de relatório no mesmo layout do formulário em papel da Secretaria da Saúde do RS.  [clique aqui para ver o repositório](https://github.com/MariaEduardaMueller/RegistroSistemaPrisional)
+- Desenvolvimento de um sistema para cadastro e consulta da ficha de identificação e saúde de pessoas privadas de liberdade, com geração de relatório no mesmo layout do formulário em papel da Secretaria da Saúde do RS.  [clique aqui](https://github.com/MariaEduardaMueller/RegistroSistemaPrisional)
 
 #### **Analista de Qualidade e Testes com IA | Estágio** - _AI/R_ (_08/2026 - 10/2026_)
 - Fundamentos de Qualidade de Software (QA) e Ciclo de Vida de Desenvolvimento de Software (SDLC);
@@ -21,7 +21,8 @@
 - Testes de APIs REST utilizando Postman;
 - Uso do AWS Bedrock, Pytest e Amazon Q Developer para desenvolvimento e automação assistidos por IA;
 - Aplicação de práticas de Quality Engineering com suporte de Inteligência Artificial.
-- Para conferir os projetos desenvolvidos até o momento [clique aqui](https://github.com/MariaEduardaMueller/Desafio_CosmeticBot). <br>
+- Projeto de avaliação automatizada, com DeepEval, do chatbot de cosméticos. [clique aqui](https://github.com/MariaEduardaMueller/Desafio_CosmeticBot). 
+- Projeto Final: Hackathon Go/No-Go da assistente de vendas Pop & Doce [clique aqui](https://github.com/MariaEduardaMueller/pop-doce-agent-evaluation) <br>
 
 
 #### **Analista de Dados | Estágio** - _Analítica 3M_ (_06/2025 - 10/2025_)
