@@ -52,7 +52,13 @@ Ferramentas: Docker, Git, Github, Apache Spark <br> -->
 
 <!-- <hr> -->
 
+
+<h2>✒️ Meu currículo</h2>
+Para acessar meu currículo, <a href="./MariaEduardaMueller_Curriculo.pdf">clique aqui</a>.
+
+
 <div><h2>Contato: </h2>
   <a href="https://www.linkedin.com/in/maria-eduarda-mueller/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=devbox&logoColor=white" target="_blank"></a>
   <a href = "mailto:contato.mariaeduardamueller1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
+
